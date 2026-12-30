@@ -1,0 +1,47 @@
+{
+  "rule": "每项全部满足才计分，未测记未测，合计 100 分。自动化报告不自动折算为总评。",
+  "items": [
+    {
+      "id": "R1",
+      "criterion": "起始工程和参考工程正常启动，海图可见",
+      "evidence": "boot",
+      "points": 10
+    },
+    {
+      "id": "R2",
+      "criterion": "镜面与联动控制生效，飞行中锁定",
+      "evidence": "turn-pause-chart1 / chart2",
+      "points": 15
+    },
+    {
+      "id": "R3",
+      "criterion": "镜面反射、恒速、折返均正确",
+      "evidence": "physics 01 / 04",
+      "points": 20
+    },
+    {
+      "id": "R4",
+      "criterion": "失误能恢复，点亮按序得分",
+      "evidence": "loss-reset / physics 04",
+      "points": 15
+    },
+    {
+      "id": "R5",
+      "criterion": "三关累计 800、1700、2700，抵达终点",
+      "evidence": "chart3-mobile",
+      "points": 20
+    },
+    {
+      "id": "R6",
+      "criterion": "暂停继续及整局复位正常",
+      "evidence": "new-game / physics 03",
+      "points": 10
+    },
+    {
+      "id": "R7",
+      "criterion": "切换视角与静音、移动端、重放一致",
+      "evidence": "chart3-mobile / physics 05 / 人工核听",
+      "points": 10
+    }
+  ]
+}

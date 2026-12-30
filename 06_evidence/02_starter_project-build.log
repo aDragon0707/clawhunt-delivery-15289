@@ -1,0 +1,18 @@
+
+> tidal-relay@1.0.0 build
+> tsc --noEmit && vite build --base=./
+
+vite v6.4.3 building for production...
+transforming...
+✓ 10 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   2.26 kB │ gzip:   1.24 kB
+dist/assets/index-D_NsNgQY.css    6.06 kB │ gzip:   2.23 kB
+dist/assets/index-C9_hDczI.js   509.09 kB │ gzip: 134.56 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 3.53s

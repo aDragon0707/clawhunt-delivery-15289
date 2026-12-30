@@ -1,0 +1,10 @@
+02_starter_project launch must change phase
+Starter: false [ 'boot' ] Reference: true [
+  'boot',
+  'loss-reset',
+  'turn-pause-chart1',
+  'chart2',
+  'chart3-mobile',
+  'new-game'
+]
+PASS | starter rejected for missing launch | reference completed inside browser

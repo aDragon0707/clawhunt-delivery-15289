@@ -1,0 +1,8 @@
+id,criterion,evidence,points
+R1,起始工程和参考工程正常启动，海图可见,boot,10
+R2,镜面与联动控制生效，飞行中锁定,turn-pause-chart1 / chart2,15
+R3,镜面反射、恒速、折返均正确,physics 01 / 04,20
+R4,失误能恢复，点亮按序得分,loss-reset / physics 04,15
+R5,三关累计 800、1700、2700，抵达终点,chart3-mobile,20
+R6,暂停继续及整局复位正常,new-game / physics 03,10
+R7,切换视角与静音、移动端、重放一致,chart3-mobile / physics 05 / 人工核听,10

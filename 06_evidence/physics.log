@@ -1,0 +1,36 @@
+replayed ticks 1896
+TAP version 13
+# Subtest: 01 / first prism turns east into south without changing speed, then loses off map
+ok 1 - 01 / first prism turns east into south without changing speed, then loses off map
+  ---
+  duration_ms: 11.7503
+  ...
+# Subtest: 02 / hit three relays, then dock. Flight locks instruments. Reset restores defaults
+ok 2 - 02 / hit three relays, then dock. Flight locks instruments. Reset restores defaults
+  ---
+  duration_ms: 4.4645
+  ...
+# Subtest: 03 / linked controls, pause, recoverable losses and three charts
+ok 3 - 03 / linked controls, pause, recoverable losses and three charts
+  ---
+  duration_ms: 18.3025
+  ...
+# Subtest: 04 / all 416 switch subsets across both board orientations agree with the grid oracle
+ok 4 - 04 / all 416 switch subsets across both board orientations agree with the grid oracle
+  ---
+  duration_ms: 219.572
+  ...
+# Subtest: 05 / repeat the actual state trace for every physics tick
+ok 5 - 05 / repeat the actual state trace for every physics tick
+  ---
+  duration_ms: 39.2478
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 326.2295

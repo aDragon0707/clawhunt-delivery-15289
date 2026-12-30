@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>潮光航线 · Tidal Relay</title><link rel="icon" href="data:,"></head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 52 52" width="48" aria-hidden="true"><rect width="52" height="52" fill="#ff6537" rx="15"/><path d="M24 12h5l5 24H18zM18 15h16v5H18z" fill="#fff7df"/><path d="M9 34q5-6 10 0t10 0t10 0h4M9 40q5-6 10 0t10 0t10 0h4" fill="none" stroke="#fff7df" stroke-width="2.8"/><path d="m5 13 10 2v4L5 22zm42 0-10 2v4l10 3z" fill="#fff7df"/></svg><div><b>潮光航线</b><small>TIDAL RELAY</small></div></div>
+ <div class="chapters"><span>01 白礁港</span><i></i><span>02 双潮湾</span><i></i><span>03 回声海峡</span></div>
+ <div class="utilities"><button id="camera" title="切换视角 (V)">俯视</button><button id="sound" aria-pressed="true">音效开</button></div>
+</header>
+<main>
+ <section class="ocean">
+   <div class="chartid"><span class="lamp"></span><strong id="phase">等待发射</strong></div>
+   <div class="score">SCORE <strong id="score">0000</strong></div>
+   <div id="viewport"><canvas aria-label="三维海图"></canvas><div id="markers"></div></div>
+   <div id="note" role="status"></div>
+   <div class="chartfoot"><span>◆　入口</span><span>◉　信标</span><span>⚑　灯塔</span></div>
+ </section>
+ <aside>
+  <div class="sectionno"><span id="number"></span><span>反射解谜</span></div>
+  <h1 id="name"></h1>
+  <p>转动海上的反射镜，让光束按顺序点亮信标，最后抵达灯塔。</p>
+  <div class="line"><b>信标</b><div id="pips"></div><span id="count"></span></div>
+  <div class="dialhead"><b>反射镜</b><button id="reset" title="重置本关 (R)">↺ 重置</button></div>
+  <div id="dials"></div>
+  <div id="rule"></div>
+  <button id="fire"></button>
+ </aside>
+</main>
+<footer><span><kbd>A–G</kbd> 转镜　<kbd>空格</kbd> 发射 / 暂停　<kbd>R</kbd> 重置本关　<kbd>Shift + R</kbd> 全部重来</span><span id="stats"></span></footer>
+<script type="module" src="/src/main.ts"></script></body></html>

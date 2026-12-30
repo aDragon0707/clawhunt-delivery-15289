@@ -1,0 +1,56 @@
+{
+  "folder": "02_starter_project",
+  "events": [
+    {
+      "name": "initial",
+      "seed": 1024,
+      "stage": 0,
+      "phase": "ready",
+      "x": -5,
+      "z": 1,
+      "vx": 0,
+      "vz": 0,
+      "bounces": 0,
+      "lit": 0,
+      "ticks": 0,
+      "score": 0,
+      "misses": 0,
+      "reason": "",
+      "angles": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "default-launch",
+      "seed": 1024,
+      "stage": 0,
+      "phase": "ready",
+      "x": -5,
+      "z": 1,
+      "vx": 0,
+      "vz": 0,
+      "bounces": 0,
+      "lit": 0,
+      "ticks": 0,
+      "score": 0,
+      "misses": 0,
+      "reason": "",
+      "angles": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "boot"
+  ],
+  "passed": false,
+  "webgl": true,
+  "failure": "launch must change phase"
+}

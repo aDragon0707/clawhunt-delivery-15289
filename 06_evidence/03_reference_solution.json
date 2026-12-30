@@ -1,0 +1,175 @@
+{
+  "folder": "03_reference_solution",
+  "events": [
+    {
+      "name": "initial",
+      "seed": 1024,
+      "stage": 0,
+      "phase": "ready",
+      "x": -5,
+      "z": 1,
+      "vx": 0,
+      "vz": 0,
+      "bounces": 0,
+      "lit": 0,
+      "ticks": 0,
+      "score": 0,
+      "misses": 0,
+      "reason": "",
+      "angles": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "default-launch",
+      "seed": 1024,
+      "stage": 0,
+      "phase": "running",
+      "x": -4.833333333333334,
+      "z": 1,
+      "vx": 4,
+      "vz": 0,
+      "bounces": 0,
+      "lit": 0,
+      "ticks": 5,
+      "score": 0,
+      "misses": 0,
+      "reason": "",
+      "angles": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "off-course",
+      "seed": 1024,
+      "stage": 0,
+      "phase": "lost",
+      "x": -2.500000000000009,
+      "z": 3.066666666666666,
+      "vx": 0,
+      "vz": 4,
+      "bounces": 1,
+      "lit": 0,
+      "ticks": 137,
+      "score": 0,
+      "misses": 1,
+      "reason": "光束驶出航道",
+      "angles": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "name": "paused",
+      "seed": 1024,
+      "stage": 0,
+      "phase": "paused",
+      "x": -5,
+      "z": 1,
+      "vx": 4,
+      "vz": 0,
+      "bounces": 0,
+      "lit": 0,
+      "ticks": 0,
+      "score": 0,
+      "misses": 0,
+      "reason": "",
+      "angles": [
+        -1,
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "chart-1",
+      "seed": 1024,
+      "stage": 0,
+      "phase": "cleared",
+      "x": 4.733333333333335,
+      "z": 1.0000000000000067,
+      "vx": 4,
+      "vz": 0,
+      "bounces": 4,
+      "lit": 3,
+      "ticks": 472,
+      "score": 800,
+      "misses": 0,
+      "reason": "",
+      "angles": [
+        -1,
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "chart-2",
+      "seed": 1024,
+      "stage": 1,
+      "phase": "cleared",
+      "x": 4.733333333333342,
+      "z": 0.9999999999999982,
+      "vx": 4,
+      "vz": 0,
+      "bounces": 6,
+      "lit": 4,
+      "ticks": 592,
+      "score": 1700,
+      "misses": 0,
+      "reason": "",
+      "angles": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "chart-3",
+      "seed": 1024,
+      "stage": 2,
+      "phase": "won",
+      "x": 4.733333333333341,
+      "z": 4.440892098500626e-15,
+      "vx": 4,
+      "vz": 0,
+      "bounces": 8,
+      "lit": 5,
+      "ticks": 832,
+      "score": 2700,
+      "misses": 0,
+      "reason": "",
+      "angles": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ]
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "boot",
+    "loss-reset",
+    "turn-pause-chart1",
+    "chart2",
+    "chart3-mobile",
+    "new-game"
+  ],
+  "passed": true,
+  "webgl": true
+}
